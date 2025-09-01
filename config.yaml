@@ -1,0 +1,16 @@
+# トレイアプリの設定ファイル
+app_name: "サーバー管理ツール"
+command_list: "test-stub.bat"
+timeout_seconds: 30
+icon_path: "kagaribi.png"
+log_path: ""
+display_field: "name"
+
+# アクションの設定
+Actions:
+  - name: "SSH接続"
+    command: "ssh {ip}"
+  - name: "Ping確認"
+    command: "ping {ip}"
+  - name: "詳細情報"
+    command: "echo サーバー: {name}, IP: {ip}, 状態: {status}"
